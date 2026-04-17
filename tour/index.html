@@ -1,0 +1,204 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Tourista | Smart Travel Booking</title>
+  <meta name="description" content="Tourista is a tourism management website">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&family=Playfair+Display:wght@600;700&display=swap" rel="stylesheet">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body data-page="home">
+  <nav class="navbar navbar-expand-lg fixed-top site-navbar">
+    <div class="container">
+      <a class="navbar-brand fw-bold" href="index.html">
+        <span class="brand-badge">TA</span>
+        <span>Tourista</span>
+      </a>
+      <button class="navbar-toggler border-0 shadow-none" type="button" data-bs-toggle="collapse" data-bs-target="#mainNav">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+        <div class="collapse navbar-collapse" id="mainNav">
+          <ul class="navbar-nav mx-auto">
+            <li class="nav-item"><a class="nav-link" href="#home">Home</a></li>
+            <li class="nav-item"><a class="nav-link" href="#packages">Packages</a></li>
+            <li class="nav-item"><a class="nav-link" href="#bookings">My Bookings</a></li>
+            <li class="nav-item"><a class="nav-link" href="#features">Features</a></li>
+          </ul>
+          <div class="nav-actions">
+            <div class="user-menu d-none" id="userMenu">
+              <button type="button" class="user-chip user-chip-button" id="navUserChip"></button>
+              <div class="logout-popup" id="logoutPopup">
+                <button type="button" class="logout-btn" id="logoutButton">Logout</button>
+              </div>
+            </div>
+            <a href="login.html" class="btn btn-outline-dark" id="loginButton">Login</a>
+            <a href="booking.html" class="btn btn-gradient">Book Now</a>
+          </div>
+        </div>
+      </div>
+  </nav>
+
+  <header class="hero-section" id="home">
+    <div class="container">
+      <div class="row align-items-center g-4">
+        <div class="col-lg-6">
+          <span class="section-pill"> Frontend Project </span>
+          <h1 class="hero-title">Plan, book, and track your travel with one modern platform.</h1>
+          <p class="hero-text">
+            Tourista simulates a complete travel booking experience with login personalization,
+            live cost calculation, payment selection, and active-package tracking.
+          </p>
+          <div class="welcome-panel" id="welcomeMessage">Welcome, Guest</div>
+          <div class="d-flex flex-wrap gap-3 mt-4">
+            <a href="booking.html" class="btn btn-gradient btn-lg">Start Booking</a>
+            <a href="#bookings" class="btn btn-outline-light btn-lg">View Active Packages</a>
+          </div>
+          <div class="hero-stats">
+            <div class="glass-card">
+              <h3>250+</h3>
+              <p>Curated tours</p>
+            </div>
+            <div class="glass-card">
+              <h3>18,000</h3>
+              <p>Travelers served</p>
+            </div>
+            <div class="glass-card">
+              <h3>4.9</h3>
+              <p>Average rating</p>
+            </div>
+          </div>
+        </div>
+        <div class="col-lg-6">
+          <div class="hero-visual-card">
+            <div class="floating-box top-box">
+              <span class="mini-label">Next Departure</span>
+              <strong>Bali Premium Escape</strong>
+              <p>22 Apr 2026</p>
+            </div>
+            <div class="floating-box bottom-box">
+              <span class="mini-label">Live Booking</span>
+              <strong>Secure Payment Flow</strong>
+              <p>Card, EMI and UPI simulation</p>
+            </div>
+            <div class="visual-overlay">
+              <span class="section-pill soft-pill">Tourista Experience</span>
+              <h2>Travel booking with beautiful UI and dynamic frontend logic</h2>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <section class="section-space" id="packages">
+    <div class="container">
+      <div class="section-heading">
+        <span class="section-pill">Popular Packages</span>
+        <h2>Choose from premium, family, and student-friendly tours</h2>
+        <p>These featured packages feed directly into the booking page and payment simulation flow.</p>
+      </div>
+      <div class="row g-4">
+        <div class="col-md-6 col-xl-3">
+          <div class="info-card">
+            <span class="tag-chip">Premium</span>
+            <h3>Bali Premium Escape</h3>
+            <p>Beach resorts, island tours, candlelight dinner, and spa sessions.</p>
+            <div class="card-meta">From Rs 68,000</div>
+          </div>
+        </div>
+        <div class="col-md-6 col-xl-3">
+          <div class="info-card">
+            <span class="tag-chip">Family</span>
+            <h3>Dubai Family Delight</h3>
+            <p>Theme parks, desert safari, city tours, and luxury family stay.</p>
+            <div class="card-meta">From Rs 82,000</div>
+          </div>
+        </div>
+        <div class="col-md-6 col-xl-3">
+          <div class="info-card">
+            <span class="tag-chip">Nature</span>
+            <h3>Kerala Backwater Retreat</h3>
+            <p>Houseboat cruise, Ayurvedic wellness, and scenic village stays.</p>
+            <div class="card-meta">From Rs 39,000</div>
+          </div>
+        </div>
+        <div class="col-md-6 col-xl-3">
+          <div class="info-card">
+            <span class="tag-chip">Student</span>
+            <h3>Goa College Break</h3>
+            <p>Beachside stay, group activities, nightlife, and local sightseeing.</p>
+            <div class="card-meta">From Rs 24,000</div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section-space soft-section" id="bookings">
+    <div class="container">
+      <div class="section-heading">
+        <span class="section-pill">My Bookings</span>
+        <h2>Active packages saved after successful payment</h2>
+        <p>Your package name, travel dates, and running status are stored in localStorage so they remain visible after refresh.</p>
+      </div>
+      <div class="row g-4" id="bookingList"></div>
+      <div class="empty-state d-none" id="bookingEmptyState">
+        No active packages yet. Complete a booking and payment to see your trip here.
+      </div>
+    </div>
+  </section>
+
+  <section class="section-space" id="features">
+    <div class="container">
+      <div class="section-heading">
+        <span class="section-pill">Platform Features</span>
+        <h2>Everything needed for a realistic end-to-end frontend demo</h2>
+      </div>
+      <div class="row g-4">
+        <div class="col-md-6 col-xl-3">
+          <div class="feature-card">
+            <h3>Login Personalization</h3>
+            <p>User name is stored using browser storage and displayed dynamically on the homepage.</p>
+          </div>
+        </div>
+        <div class="col-md-6 col-xl-3">
+          <div class="feature-card">
+            <h3>Live Summary</h3>
+            <p>Travel cost, dates, passengers, and selected package update instantly in the booking page.</p>
+          </div>
+        </div>
+        <div class="col-md-6 col-xl-3">
+          <div class="feature-card">
+            <h3>Payment UI</h3>
+            <p>Simulated gateway includes Credit Card, Debit Card, EMI, and UPI flows.</p>
+          </div>
+        </div>
+        <div class="col-md-6 col-xl-3">
+          <div class="feature-card">
+            <h3>Success Redirect</h3>
+            <p>After payment success, the user is returned to the homepage automatically.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <footer class="site-footer">
+    <div class="container d-flex flex-wrap justify-content-between align-items-center gap-3">
+      <p class="mb-0">Tourista | Travel booking website with simulated payment experience</p>
+      <div class="d-flex gap-3">
+        <a href="login.html">Login</a>
+        <a href="booking.html">Booking</a>
+        <a href="payment.html">Payment</a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>
